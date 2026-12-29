@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.4.0",
-  "notes": "Messages lus et dictés à la voix",
-  "files": { "complet": "abord-complet-0.4.0.apk", "essai": "abord-essai-0.4.0.apk" }
+  "versionCode": 7,
+  "versionName": "0.5.0",
+  "notes": "Ronds-points exacts, réglages du GPS, écrire à un contact",
+  "files": { "complet": "abord-complet-0.5.0.apk", "essai": "abord-essai-0.5.0.apk" }
 }
