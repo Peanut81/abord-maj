@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.6.0",
-  "notes": "Coach de conduite, suivi du véhicule, unités au choix",
-  "files": { "complet": "abord-complet-0.6.0.apk", "essai": "abord-essai-0.6.0.apk" }
+  "versionCode": 9,
+  "versionName": "0.7.0",
+  "notes": "Page d'accueil, quatre langues, conditions d'utilisation",
+  "files": { "complet": "abord-complet-0.7.0.apk", "essai": "abord-essai-0.7.0.apk" }
 }
