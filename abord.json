@@ -1,6 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "0.7.2",
-  "notes": "Supprimer un message en le glissant à gauche ou à droite",
-  "files": { "complet": "abord-complet-0.7.2.apk", "essai": "abord-essai-0.7.2.apk" }
+  "versionCode": 12,
+  "versionName": "0.8.0",
+  "notes": "Réglages rangés en sous-menus, coach proposé au premier démarrage",
+  "files": {
+    "complet": "abord-complet-0.8.0.apk",
+    "essai": "abord-essai-0.8.0.apk"
+  }
 }
