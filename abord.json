@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.7.0",
-  "notes": "Page d'accueil, quatre langues, conditions d'utilisation",
-  "files": { "complet": "abord-complet-0.7.0.apk", "essai": "abord-essai-0.7.0.apk" }
+  "versionCode": 10,
+  "versionName": "0.7.1",
+  "notes": "Écran À propos allégé",
+  "files": { "complet": "abord-complet-0.7.1.apk", "essai": "abord-essai-0.7.1.apk" }
 }
