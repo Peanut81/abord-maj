@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "0.13.0",
-  "notes": "Circulation, travaux et accidents des services officiels : Suisse, France, Pays-Bas, Luxembourg, Finlande et Flandre. WhatsApp : tes nouveaux messages peuvent partir sans quitter Abord (à activer dans Réglages > Messages). La carte revient toute seule après une ouverture sans réseau.",
+  "versionCode": 18,
+  "versionName": "0.14.0",
+  "notes": "Ajoute des étapes à ton trajet, à la main ou à la voix, et laisse Abord trouver le meilleur ordre. Choisis l'adresse de départ d'un trajet prévu. Corrige une limitation fausse en touchant le panneau. L'envoi WhatsApp est proposé dès le premier démarrage.",
   "files": {
-    "complet": "abord-complet-0.13.0.apk",
-    "essai": "abord-essai-0.13.0.apk"
+    "complet": "abord-complet-0.14.0.apk",
+    "essai": "abord-essai-0.14.0.apk"
   }
 }
