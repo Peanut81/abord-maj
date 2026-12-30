@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "0.8.0",
-  "notes": "Réglages rangés en sous-menus, coach proposé au premier démarrage",
+  "versionCode": 13,
+  "versionName": "0.9.0",
+  "notes": "Place de parking retrouvée, carnet de trajets professionnels en PDF ou Excel, lien vers le mode d'emploi",
   "files": {
-    "complet": "abord-complet-0.8.0.apk",
-    "essai": "abord-essai-0.8.0.apk"
+    "complet": "abord-complet-0.9.0.apk",
+    "essai": "abord-essai-0.9.0.apk"
   }
 }
