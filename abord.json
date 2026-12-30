@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "0.9.0",
-  "notes": "Place de parking retrouvée, carnet de trajets professionnels en PDF ou Excel, lien vers le mode d'emploi",
+  "versionCode": 14,
+  "versionName": "0.10.0",
+  "notes": "Trajets prévus avec rappel de départ, partage de l'heure d'arrivée, pause conseillée après 2 h, bilan du mois",
   "files": {
-    "complet": "abord-complet-0.9.0.apk",
-    "essai": "abord-essai-0.9.0.apk"
+    "complet": "abord-complet-0.10.0.apk",
+    "essai": "abord-essai-0.10.0.apk"
   }
 }
