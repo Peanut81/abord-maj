@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "0.12.0",
-  "notes": "Cartes hors ligne : télécharge une zone dans Réglages, puis garde la carte, la recherche d'adresses et l'itinéraire même sans réseau.",
+  "versionCode": 17,
+  "versionName": "0.13.0",
+  "notes": "Circulation, travaux et accidents des services officiels : Suisse, France, Pays-Bas, Luxembourg, Finlande et Flandre. WhatsApp : tes nouveaux messages peuvent partir sans quitter Abord (à activer dans Réglages > Messages). La carte revient toute seule après une ouverture sans réseau.",
   "files": {
-    "complet": "abord-complet-0.12.0.apk",
-    "essai": "abord-essai-0.12.0.apk"
+    "complet": "abord-complet-0.13.0.apk",
+    "essai": "abord-essai-0.13.0.apk"
   }
 }
