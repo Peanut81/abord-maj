@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "0.10.0",
-  "notes": "Trajets prévus avec rappel de départ, partage de l'heure d'arrivée, pause conseillée après 2 h, bilan du mois",
+  "versionCode": 15,
+  "versionName": "0.11.0",
+  "notes": "Personnalise Abord dans Réglages : six couleurs, six styles de carte, boutons à gauche ou à droite, ordre des boutons de la barre.",
   "files": {
-    "complet": "abord-complet-0.10.0.apk",
-    "essai": "abord-essai-0.10.0.apk"
+    "complet": "abord-complet-0.11.0.apk",
+    "essai": "abord-essai-0.11.0.apk"
   }
 }
