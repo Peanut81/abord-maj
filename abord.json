@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "0.16.0",
-  "notes": "Ajoute autant de favoris que tu veux, en plus de Maison et Travail. Suis plusieurs véhicules, étiquetés « privé » ou « travail » si tu le souhaites : leurs trajets sont classés tout seuls, et tu peux changer le classement ou le véhicule de chaque trajet. La voiture peut être reconnue par son Bluetooth.",
+  "versionCode": 21,
+  "versionName": "0.17.0",
+  "notes": "Une étoile à côté de la destination l'ajoute tout de suite à tes favoris, avant le départ ou à l'arrivée. Tes favoris apparaissent aussi dès que tu tapes leur nom dans la recherche.",
   "files": {
-    "complet": "abord-complet-0.16.0.apk",
-    "essai": "abord-essai-0.16.0.apk"
+    "complet": "abord-complet-0.17.0.apk",
+    "essai": "abord-essai-0.17.0.apk"
   }
 }
