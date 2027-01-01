@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "0.15.0",
-  "notes": "Signale un accident, des travaux, du verglas, un obstacle ou une route fermée, en deux touches ou à la voix, et vois ceux des autres conducteurs. Option à activer avec le mégaphone sur la carte. Nouvelles conditions annoncées pour le 15 février 2027.",
+  "versionCode": 20,
+  "versionName": "0.16.0",
+  "notes": "Ajoute autant de favoris que tu veux, en plus de Maison et Travail. Suis plusieurs véhicules, étiquetés « privé » ou « travail » si tu le souhaites : leurs trajets sont classés tout seuls, et tu peux changer le classement ou le véhicule de chaque trajet. La voiture peut être reconnue par son Bluetooth.",
   "files": {
-    "complet": "abord-complet-0.15.0.apk",
-    "essai": "abord-essai-0.15.0.apk"
+    "complet": "abord-complet-0.16.0.apk",
+    "essai": "abord-essai-0.16.0.apk"
   }
 }
