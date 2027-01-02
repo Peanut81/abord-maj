@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "0.17.0",
-  "notes": "Une étoile à côté de la destination l'ajoute tout de suite à tes favoris, avant le départ ou à l'arrivée. Tes favoris apparaissent aussi dès que tu tapes leur nom dans la recherche.",
+  "versionCode": 22,
+  "versionName": "0.18.0",
+  "notes": "La musique se met en pause pendant la lecture d'un message et ta réponse, puis reprend seule. Le texte du message s'affiche dans la fiche, avec un bouton pour répondre.",
   "files": {
-    "complet": "abord-complet-0.17.0.apk",
-    "essai": "abord-essai-0.17.0.apk"
+    "complet": "abord-complet-0.18.0.apk",
+    "essai": "abord-essai-0.18.0.apk"
   }
 }
